@@ -11,6 +11,7 @@
 1. Ressources (liens, livres ...) = ajouter + lister
 1. Stockage de documents (cours, ressources, etc) ?
 1. Feuille de présence = se signaler + récapitulatif administration/formateur
-1. Tableau de bord des étudiants (notes, présences)
+1. Tableau de bord des étudiants (notes, présences) = par session
 1. Progression pédagogique (consultation ? mise à jour)
-1. Distribution de tâches par consensus (votes, tirage au sort pour départager ?)
+1. Distribution de tâches par consensus (votes, tirage au sort pour départager ?) => à creuser
+1. Forum => à creuser
