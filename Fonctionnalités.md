@@ -13,3 +13,4 @@
 1. Feuille de présence
 1. Tableau de bord des étudiants (notes, présences)
 1. Progression pédagogique (consultation ? mise à jour)
+1. Distribution de tâches par consensus (votes, tirage au sort pour départager ?)
