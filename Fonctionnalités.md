@@ -1,10 +1,25 @@
+# Spécifications
+## Contexte
+Pour la formation en ligne, il faut adjoindre à des outils de visioconférence (audio + partage d'écran) un ensemble de fonctionnalités pour faciliter l'apprentissage et donner du retour aux formateurs et étudiants.
+Développer une partie de ces fonctionnalités est le but de ce projet.
+
+## Rôles
+* Formateur : personne qui anime une formation à distance.
+* Etudiant : personne qui participe à une formation à distance.
+* Participant : formateur ou étudiant.
+* Gestionnaire : personne qui gère la formation (administration).
+* Membre : formateur, étudiant, ou gestionnaire.
+
 # Fonctionnalités
 
-1. Correction par ses pairs
-   1. Attribuer copies
+1. Correction par ses pairs, 
+   1. Attribuer automatiquement les copies aux étudiants
    1. Corriger une copie par étudiant
    1. Consolider et afficher résultats = voir copie
-1. Travail par groupe (lister + créer projets/exercices + gérer groupes)
+1. Travail par groupe
+   1. Le _formateur_ crée un exercice à faire en groupe (EFG)
+   1. Lister les groupes
+   1. Gérer les groupes
 1. Evaluations (historique & agenda formateur + étudiant + créer)
 1. Questionnaires (en donner + étudiant y répondre + formateur voir résultat)
 1. Trombinoscope par session + lister sessions
