@@ -3,6 +3,8 @@
 Pour la formation en ligne, il faut adjoindre à des outils de visioconférence (audio + partage d'écran) un ensemble de fonctionnalités pour faciliter l'apprentissage et donner du retour aux formateurs et étudiants.
 Développer une partie de ces fonctionnalités est le but de ce projet.
 
+
+
 ## Rôles
 * Formateur : personne qui anime une formation à distance.
 * Etudiant : personne qui participe à une formation à distance.
