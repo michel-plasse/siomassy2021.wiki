@@ -1,6 +1,9 @@
 # Fonctionnalités
 
-1. Correction par ses pairs (attribuer copies + corriger une copie par étudiant + consolider et afficher résultats = voir copie)
+1. Correction par ses pairs
+   1. Attribuer copies
+   1. Corriger une copie par étudiant
+   1. Consolider et afficher résultats = voir copie
 1. Travail par groupe (lister + créer projets/exercices + gérer groupes)
 1. Evaluations (historique & agenda formateur + étudiant + créer)
 1. Questionnaires (en donner + étudiant y répondre + formateur voir résultat)
