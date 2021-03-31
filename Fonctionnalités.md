@@ -14,23 +14,36 @@ Développer une partie de ces fonctionnalités est le but de ce projet.
 
 # Fonctionnalités
 
-1. Correction par ses pairs, 
+1. Correction par ses pairs, pour passer à l'échelle et pour accroitre son niveau (corriger d'autres copies permet d'apprendre plus sur le sujet)
    1. Attribuer automatiquement les copies aux étudiants
    1. Corriger une copie par étudiant
    1. Consolider et afficher résultats = voir copie
-1. Travail par groupe
+1. Organiser le travail par groupe, qui est efficace en apprentissage
    1. Le _formateur_ crée un exercice à faire en groupe (EFG)
-   1. Lister les groupes
-   1. Gérer les groupes
-1. Evaluations (historique & agenda formateur + étudiant + créer)
-1. Questionnaires (en donner + étudiant y répondre + formateur voir résultat)
+   1. Le participant crée un groupe et y ajoute des étudiants
+   1. Le participant liste les groupes de l'EFG
+1. Poser une question, pour avoir un retour rapide (y compris les pouces)
+   1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre)
+   1. Le participant répond à une question
+   1. Le participant affiche les réponses à une question
+   1. Le participant liste les questions (de quoi : classe, promotion, session ?)
+1. Feuille de présence, pour faciliter au maximum cette tâche administrative
+   1. L'étudiant signale sa présence
+   1. Le membre liste les présences à une séance
+   1. Le membre liste la présence d'un étudiant donné
+1. Suivi de qui a participé et beaucoup durant la séance (ou l'ensemble), pour équilibrer les interventions de chacun
+   1. Le formateur affiche les participation
+   1. Il les met à jour (pas/un peu/beaucoup)
+1. Questionnaires, pour mesurer l'avancement
+   1. Le formateur peut 
+1. Evaluations
+   1. Historique & agenda formateur
+   1. Idem pour l'étudiant
+   1. Créer une évaluation
 1. Trombinoscope par session + lister sessions
 1. Planning ?
-1. Suivi de la participation en séance (MAJ qui a participé et beaucoup :-))
-1. Pouces (proposer/voir + répondre)
 1. Ressources (liens, livres ...) = ajouter + lister
 1. Stockage de documents (cours, ressources, etc) ?
-1. Feuille de présence = se signaler + récapitulatif administration/formateur
 1. Tableau de bord des étudiants (notes, présences) = par session
 1. Progression pédagogique (consultation ? mise à jour)
 1. Distribution de tâches par consensus (votes, tirage au sort pour départager ?) => à creuser
