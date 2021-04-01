@@ -41,14 +41,16 @@ Développer une partie de ces fonctionnalités est le but de ce projet.
    1. L'_étudiant_ liste ses questionnaires.
    1. L'_étudiant_ répond à un questionnaire.
 1. Evaluations
-   1. Historique & agenda formateur
-   1. Idem pour l'étudiant
-   1. Créer une évaluation
-1. Trombinoscope par session + lister sessions
+   1. Le _formateur_ liste les évaluations qu'il a données ou va donner.
+   1. L'_étudiant_ liste celles qu'il a passées ou va passer.
+   1. Le _formateur_ planifie une évaluation (et la modifier ou la supprimer).
+1. Trombinoscope par session, pour mieux se connaître :
+   1. Le _membre_ peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants).
+   1. Le _membre_ peut afficher le trombinoscope d'une session.
+1. Distribution de tâches par consensus (votes, tirage au sort pour départager ?) => à creuser
 1. Planning ?
 1. Ressources (liens, livres ...) = ajouter + lister
 1. Stockage de documents (cours, ressources, etc) ?
 1. Tableau de bord des étudiants (notes, présences) = par session
 1. Progression pédagogique (consultation ? mise à jour)
-1. Distribution de tâches par consensus (votes, tirage au sort pour départager ?) => à creuser
 1. Forum => à creuser
