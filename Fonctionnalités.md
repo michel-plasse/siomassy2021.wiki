@@ -14,15 +14,15 @@ Développer une partie de ces fonctionnalités est le but de ce projet.
 
 # Fonctionnalités
 
-1. Correction par ses pairs, pour passer à l'échelle et pour accroitre son niveau (corriger d'autres copies permet d'apprendre plus sur le sujet)
-   1. Attribuer automatiquement les copies aux étudiants
-   1. Corriger une copie par étudiant
-   1. Consolider et afficher résultats = voir copie
-1. Organiser le travail par groupe, qui est efficace en apprentissage
-   1. Le _formateur_ crée un exercice à faire en groupe (EFG)
-   1. Le participant crée un groupe et y ajoute des étudiants
-   1. Le participant liste les groupes de l'EFG
-1. Poser une question, pour avoir un retour rapide (y compris les pouces)
+1. Correction par ses pairs, pour passer à l'échelle et pour accroitre son niveau (corriger d'autres copies permet de mieux comprendre le sujet) :
+   1. Attribuer automatiquement chaque copie à 3 autres étudiants.
+   1. L'_étudiant_ corrige une copie.
+   1. L'_étudiant_ voit sa copie avec les corrections consolidées.
+1. Organiser le travail par groupe, qui est efficace en apprentissage :
+   1. Le _formateur_ crée un exercice à faire en groupe (EFG).
+   1. Le participant crée un groupe et y ajoute des étudiants.
+   1. Le participant liste les groupes de l'EFG.
+1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
    1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre)
    1. Le participant répond à une question
    1. Le participant affiche les réponses à une question
