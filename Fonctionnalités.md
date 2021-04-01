@@ -27,15 +27,19 @@ Développer une partie de ces fonctionnalités est le but de ce projet.
    1. Le participant répond à une question
    1. Le participant affiche les réponses à une question
    1. Le participant liste les questions (de quoi : classe, promotion, session ?)
-1. Feuille de présence, pour faciliter au maximum cette tâche administrative
-   1. L'étudiant signale sa présence
-   1. Le membre liste les présences à une séance
-   1. Le membre liste la présence d'un étudiant donné
+1. Feuille de présence, pour faciliter au maximum cette tâche administrative :
+   1. L'_étudiant_ signale sa présence à la séance courante.
+   1. Le _membre_ liste les présences à une séance.
+   1. Le _membre_ liste la présence d'un étudiant donné à toutes les séances.
 1. Suivi de qui a participé et beaucoup durant la séance (ou l'ensemble), pour équilibrer les interventions de chacun
-   1. Le formateur affiche les participation
-   1. Il les met à jour (pas/un peu/beaucoup)
-1. Questionnaires, pour mesurer l'avancement
-   1. Le formateur peut 
+   1. Le _formateur_ affiche les participations de chaque étudiant (à la séance et au total des séances).
+   1. Il les met à jour (pas/un peu/beaucoup).
+1. Questionnaires, pour que les étudiants et le formateur mesurent les acquis de chacun :
+   1. Le _formateur_ liste ses questionnaires (toutes sessions confondues).
+   1. Le _formateur_ crée, modifie, supprime un questionnaire.
+   1. Le _formateur_ ajoute un questionnaire à une séance.
+   1. L'_étudiant_ liste ses questionnaires.
+   1. L'_étudiant_ répond à un questionnaire.
 1. Evaluations
    1. Historique & agenda formateur
    1. Idem pour l'étudiant
