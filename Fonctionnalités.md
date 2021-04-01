@@ -14,10 +14,6 @@ Développer une partie de ces fonctionnalités est le but de ce projet.
 
 # Fonctionnalités
 
-1. Correction par ses pairs, pour passer à l'échelle et pour accroitre son niveau (corriger d'autres copies permet de mieux comprendre le sujet) :
-   1. Attribuer automatiquement chaque copie à 3 autres étudiants.
-   1. L'_étudiant_ corrige une copie.
-   1. L'_étudiant_ voit sa copie avec les corrections consolidées.
 1. Organiser le travail par groupe, qui est efficace en apprentissage :
    1. Le _formateur_ crée un exercice à faire en groupe (EFG).
    1. Le participant crée un groupe et y ajoute des étudiants.
@@ -47,7 +43,16 @@ Développer une partie de ces fonctionnalités est le but de ce projet.
 1. Trombinoscope par session, pour mieux se connaître :
    1. Le _membre_ peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants).
    1. Le _membre_ peut afficher le trombinoscope d'une session.
-1. Distribution de tâches par consensus (votes, tirage au sort pour départager ?) => à creuser
+1. Inscription des étudiants, pour soulager l'administration :
+   1. L'_étudiant_ s'inscrit sur l'application (confirmation par email).
+   1. Le _gestionnaire_ ou le _formateur_ l'accepte dans une session de formation (ou l'en retire, si erreur).
+1. _Distribution de tâches par consensus (votes, tirage au sort pour départager ?) : le kanban suffit ?_
+1. Kanban, pour suivre le travail
+   1. Le participant peut lister les tâches
+1. Correction par ses pairs, pour passer à l'échelle et pour accroitre son niveau (corriger d'autres copies permet de mieux comprendre le sujet) :
+   1. Attribuer automatiquement chaque copie à 3 autres étudiants.
+   1. L'_étudiant_ corrige une copie.
+   1. L'_étudiant_ voit sa copie avec les corrections consolidées.
 1. Planning ?
 1. Ressources (liens, livres ...) = ajouter + lister
 1. Stockage de documents (cours, ressources, etc) ?
