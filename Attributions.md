@@ -20,9 +20,8 @@
 ||5.5 L'étudiant répond à un questionnaire.|
 |Christelle|5.3 Le formateur ajoute un questionnaire à une séance|
 ||9.1 L'administrateur gère les canaux (crud).|
-|Hanane|4.1 Le formateur affiche les participations de chaque étudiant (à la séance et au total des séances). |
-||4.2  Il les met à jour (pas/un peu/beaucoup). |
-|||
+|Hanane|4.1 Le formateur affiche les participations de chaque étudiant (à la séance et au total des séances). & 4.2  Il les met à jour (pas/un peu/beaucoup).|
+||6.1 Le formateur liste les évaluations qu'il a donné ou qu'il va donné|
 |Merwan|6.3 Le formateur planifie une évaluation (et la modifier ou la supprimer).|
 ||6.4  Le formateur liste les notes pour une évaluation. |
 |Pierre|3.3 Le membre liste la présence d'un étudiant donné à toutes les séances.|
