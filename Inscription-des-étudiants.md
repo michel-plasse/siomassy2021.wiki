@@ -10,5 +10,5 @@
 3. Je reçois un mail de vérification 
 4. Le mail contient un lien pour confirmer mon inscription 
 5. En cliquant sur le lien, une page affiche qu'on est bien inscrit
-6. Un fois la confirmation d'inscription, je peux m'identifier
+6. Un fois la confirmation d'inscription, je peux m'identifier l'email et le mot de passe
 
