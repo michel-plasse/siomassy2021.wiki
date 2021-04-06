@@ -12,6 +12,6 @@
 5. Je reçois un mail de vérification 
 6. Tant que je ne confirme pas le mail, je ne peux pas me connecter
 7. Le mail contient un lien pour confirmer mon inscription 
-8. En cliquant sur le lien, une page affiche qu'on est bien inscrit
-9. Un fois la confirmation d'inscription, je peux m'identifier l'email et le mot de passe
+8. En cliquant sur le lien, une page affiche que je suis bien inscrit
+9. Un fois la confirmation d'inscription, je peux m'identifier avec l'email et le mot de passe
 
