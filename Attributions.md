@@ -27,7 +27,7 @@
 |Pierre|3.3 Le membre liste la présence d'un étudiant donné à toutes les séances.|
 ||9.2 L'administrateur ajoute ou retire un membre au canal.|
 |Sana|3.1 L'étudiant signale sa présence à la séance courante & 3.2 Le membre liste les présences à une séance|
-|||
+||6.2 L'étudiant liste celles qu'il a passées ou va passer.|
 |Sandra|5.1 Le formateur liste ses questionnaires (toutes sessions confondues). [1]|
 ||5.2 Le formateur affiche, crée, modifie, supprime un questionnaire. [2]|
 |Shanna|9.3 Le membre liste les membres d'un canal|
