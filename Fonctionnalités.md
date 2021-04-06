@@ -43,6 +43,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. L'_étudiant_ liste celles qu'il a passées ou va passer. [1], à fusionner avec précédente
    1. Le _formateur_ planifie une évaluation (et la modifier ou la supprimer). [1]
    1. Le formateur liste les notes pour une évaluation. [1]
+   1. Le formateur saisit les notes d'une évaluation. [2]
 1. Trombinoscope par session, pour mieux se connaître :
    1. Le _membre_ peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants). [1]
    1. Le _membre_ peut afficher le trombinoscope d'une session. [1]
