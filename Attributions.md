@@ -2,7 +2,7 @@
 
 | Personne | Fonctionnalités |
 |-|-|
-|Ayoub|A compléter|
+|Ayoub|1.1 Le formateur crée un exercice à faire en groupe (EFG)|
 |Anouar|8.1 L'étudiant s'inscrit sur l'application (confirmation par email). [3]|
 ||1.4 Le participant liste les EFG du canal. [1]|
 |Carole|5.4 L'étudiant liste ses questionnaires|
