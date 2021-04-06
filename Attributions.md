@@ -14,10 +14,10 @@
 ||8.2 Le gestionnaire l'ajoute dans une session de formation (ou l'en retire, si erreur)|
 |Bienvenu|2.2 Le participant répond à une question|
 ||2.3 Le participant affiche les réponses à une question|
+|Borel|2.1 Le participant liste les questions du canal|
+||2.4 Le formateur pose une question (oui/non, à choix multiples, à saisie libre)|
 |Christelle|5.3 Le formateur ajoute un questionnaire à une séance|
 ||9.1 L'administrateur gère les canaux (crud).|
-|Borel|2.1Le participant liste les questions du canal|
-|Borel|2.4Le formateur pose une question (oui/non, à choix multiples, à saisie libre)|
 |Sandra|5.1 Le formateur liste ses questionnaires (toutes sessions confondues).|
 ||5.2 Le formateur crée, modifie, supprime un questionnaire.|
 |Shanna|9.3 Le membre liste les membres d'un canal|
