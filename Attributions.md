@@ -14,8 +14,8 @@
 ||8.2 Le gestionnaire l'ajoute dans une session de formation (ou l'en retire, si erreur)|
 |Bienvenu|2.2 Le participant répond à une question|
 ||2.3 Le participant affiche les réponses à une question|
-|Borel|2.1 Le participant liste les questions du canal [1]|
-||2.4 Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]|
+|Borel|2.1 Le participant liste les questions du canal |
+||2.4 Le formateur pose une question (oui/non, à choix multiples, à saisie libre)|
 |Carole|5.4 L'étudiant liste ses questionnaires|
 ||5.5 L'étudiant répond à un questionnaire.|
 |Christelle|5.3 Le formateur ajoute un questionnaire à une séance|
