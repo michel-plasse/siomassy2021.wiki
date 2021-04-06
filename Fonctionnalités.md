@@ -55,9 +55,10 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. L'administrateur ajoute ou retire un membre au canal. [1 ou 2]
    1. Le membre liste les membres d'un canal. [1]
    1. Le membre liste les canaux dont il est membre. [1]
-1. _Distribution de tâches par consensus (votes, tirage au sort pour départager ?) : le kanban suffit ?_
 1. Kanban, pour suivre le travail
-   1. Le participant peut lister les tâches
+   1. Le participant peut afficher le kanban (à faire, en cours, fait, bloquant) [2]
+   1. Le participant peut déplacer une tâche [1 simple, 2 par glisser/déposer]
+1. _Distribution de tâches par consensus (votes, tirage au sort pour départager ?) : le kanban suffit ?_
 1. Correction par ses pairs, pour passer à l'échelle et pour accroitre son niveau (corriger d'autres copies permet de mieux comprendre le sujet) :
    1. Attribuer automatiquement chaque copie à 3 autres étudiants.
    1. L'_étudiant_ corrige une copie.
