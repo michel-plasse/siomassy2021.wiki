@@ -2,7 +2,9 @@
 
 | Personne | Fonctionnalités |
 |-|-|
-|Ayoub|1.1 Le formateur crée un exercice à faire en groupe (EFG)|
+|Amir|7.1 Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants)|
+||7.2 Le membre peut afficher le trombinoscope d'une session|
+|Ayoub|A compléter|
 |Anouar|8.1 L'étudiant s'inscrit sur l'application (confirmation par email). [3]|
 ||1.4 Le participant liste les EFG du canal. [1]|
 |Carole|5.4 L'étudiant liste ses questionnaires|
@@ -20,6 +22,5 @@
 ||5.2 Le formateur crée, modifie, supprime un questionnaire.|
 |Shanna|9.3 Le membre liste les membres d'un canal|
 ||9.4 Le membre liste les canaux dont il est membre|
-|Amir|7.1 Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants)|
-||7.2 Le membre peut afficher le trombinoscope d'une session|
+
 
