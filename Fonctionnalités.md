@@ -3,14 +3,15 @@
 Pour la formation en ligne, il faut adjoindre à des outils de visioconférence (audio + partage d'écran) un ensemble de fonctionnalités pour faciliter l'apprentissage et donner du retour aux formateurs et étudiants.
 Développer une partie de ces fonctionnalités est le but de ce projet.
 
-Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou framateam. Un canal peut rassembler une ou plusieurs sessions de formation, ou des étudiants indépendamment de sessions définiées. Le travail se fait par _séance_.
+Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou framateam. Un canal peut rassembler une ou plusieurs _sessions de formation_, ou des étudiants indépendamment de sessions définiées. Le travail se fait par _séance_.
 
 ## Rôles
-* Formateur : personne qui anime une formation à distance.
-* Etudiant : personne qui participe à une formation à distance.
-* Participant : formateur ou étudiant.
-* Gestionnaire : personne qui gère la formation (administration).
-* Membre : formateur, étudiant, ou gestionnaire.
+* Formateurs : personnes qui animent une formation à distance.
+* Etudiants : personnes qui participent à une formation à distance.
+* Participants : formateurs ou étudiants.
+* Gestionnaires : personnes qui gèrent la formation (administration).
+* Administrateurs : personnes qui administrent la formation en ligne (gestionnaires ou formateurs)
+* Membres : formateurs, étudiants, ou gestionnaires.
 
 # Fonctionnalités
 
@@ -18,7 +19,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le _formateur_ crée un exercice à faire en groupe (EFG).
    1. Le participant crée un groupe et y ajoute des étudiants.
    1. Le participant liste les groupes de l'EFG.
-   1. Le participant liste les EFG de la 
+   1. Le participant liste les EFG du canal.
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
    1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre)
    1. Le participant répond à une question
@@ -47,6 +48,11 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
 1. Inscription des étudiants, pour soulager l'administration :
    1. L'_étudiant_ s'inscrit sur l'application (confirmation par email).
    1. Le _gestionnaire_ ou le _formateur_ l'accepte dans une session de formation (ou l'en retire, si erreur).
+1. Gestion des canaux
+   1. L'administrateur crée ou supprime des canaux.
+   1. L'administrateur ajoute ou retire un membre au canal.
+   1. Le membre liste les membres d'un canal.
+   1. Le membre liste les canaux dont il est membre.
 1. _Distribution de tâches par consensus (votes, tirage au sort pour départager ?) : le kanban suffit ?_
 1. Kanban, pour suivre le travail
    1. Le participant peut lister les tâches
