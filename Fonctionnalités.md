@@ -14,12 +14,13 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
 * Membres : formateurs, étudiants, ou gestionnaires.
 
 # Fonctionnalités
+1 = facile, 2 = moyen, 3 = difficile
 
 1. Organiser le travail par groupe, qui est efficace en apprentissage :
-   1. Le _formateur_ crée un exercice à faire en groupe (EFG).
+   1. Le _formateur_ crée un exercice à faire en groupe (EFG). [1]
    1. Le participant crée un groupe et y ajoute des étudiants.
-   1. Le participant liste les groupes de l'EFG.
-   1. Le participant liste les EFG du canal.
+   1. Le participant liste les groupes de l'EFG. [2, peut explorer JSON]
+   1. Le participant liste les EFG du canal. [1]
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
    1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre)
    1. Le participant répond à une question
