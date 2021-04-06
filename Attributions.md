@@ -26,3 +26,5 @@
 ||9.4 Le membre liste les canaux dont il est membre|
 |Sana|3.1 L'étudiant signale sa présence à la séance courante|
 ||3.2 Le membre liste les présences à une séance|
+|Sandra|5.1 Le formateur liste ses questionnaires (toutes sessions confondues). [1]|
+||5.2 Le formateur affiche, crée, modifie, supprime un questionnaire. [2]|
