@@ -22,12 +22,13 @@
 ||9.1 L'administrateur gère les canaux (crud).|
 |Hanane|4.1 Le formateur affiche les participations de chaque étudiant (à la séance et au total des séances). |
 ||4.2  Il les met à jour (pas/un peu/beaucoup). |
+|||
 |Merwan|6.3 Le formateur planifie une évaluation (et la modifier ou la supprimer).|
 ||6.4  Le formateur liste les notes pour une évaluation. |
 |Pierre|3.3 Le membre liste la présence d'un étudiant donné à toutes les séances.|
 ||9.2 L'administrateur ajoute ou retire un membre au canal.|
-|Sana|3.1 L'étudiant signale sa présence à la séance courante|
-||3.2 Le membre liste les présences à une séance|
+|Sana|3.1 L'étudiant signale sa présence à la séance courante & 3.2 Le membre liste les présences à une séance|
+|||
 |Sandra|5.1 Le formateur liste ses questionnaires (toutes sessions confondues). [1]|
 ||5.2 Le formateur affiche, crée, modifie, supprime un questionnaire. [2]|
 |Shanna|9.3 Le membre liste les membres d'un canal|
