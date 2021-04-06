@@ -5,7 +5,7 @@
 | Personne | Fonctionnalités |
 |-|-|
 
-|Anouar|8.1 L'étudiant s'inscrit sur l'application (confirmation par email). [3]|
+| Anouar | 8.1 L'étudiant s'inscrit sur l'application (confirmation par email). [3]|
 
 ||1.4 Le participant liste les EFG du canal. [1]|
 
