@@ -2,7 +2,7 @@
 ## Histoire utilisateur
 * En tant qu'utilisateur (étudiant)
 * Je peux m'inscrire 
-* Si bien que je peux m'identifier dans l'application web
+* Si bien que je peux m'inscrire sur un cours
 
 ## Test d'acceptation
 * On doit avoir un formulaire d'inscription
