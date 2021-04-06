@@ -12,4 +12,4 @@
 |Christelle|5.3 Le formateur ajoute un questionnaire à une séance|
 ||9.1 L'administrateur gère les canaux (crud).|
 |Bienvenu|2.2 Le participant répond à une question|
-|Bienvenu|2.3 Le participant affiche les réponses à une question|
+||2.3 Le participant affiche les réponses à une question|
