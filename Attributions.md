@@ -20,12 +20,7 @@
 ||2.3 Le participant affiche les réponses à une question|
 |Shanna|9.3 Le membre liste les membres d'un canal|
 ||9.4 Le membre liste les canaux dont il est membre|
-
-|Amir|7.1 Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants)|
-||7.2 Le membre peut afficher le trombinoscope d'une session|
-|Amir|7.1 Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants)|
-||7.2 Le membre peut afficher le trombinoscope d'une session|
 |Hanane|4.1 Le formateur affiche les participations de chaque étudiant (à la séance et au total des séances). |
-|Hanane|4.2  Il les met à jour (pas/un peu/beaucoup). |
+||4.2  Il les met à jour (pas/un peu/beaucoup). |
 |Sana|3.1 L'étudiant signale sa présence à la séance courante|
 ||3.2 Le membre liste les présences à une séance|
