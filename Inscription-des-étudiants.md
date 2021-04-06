@@ -9,4 +9,4 @@
 * On doit avoir un bouton permettant de valider le formulaire
 * Les inputs doivent être sécurisé 
 * on doit recevoir un mail de confirmation dans le cas ou le formulaire est validé 
-* En cas d'erreur, on doit recevoir une alert nous informant que les identifiants sont incorrects 
+* En cas d'erreur, on doit recevoir une alerte nous informant que les informations entrées ne correspondent pas aux info attendus
