@@ -7,6 +7,7 @@
 ## Test d'acceptation
 1. Je dois saisir mon prénom et mon nom, mon email, un mot de passe, confirmation mot de passe
 2. Je dois valider mon inscription avec un bouton
+3. Si le mot de passe est différent de sa confirmation, j'en suis averti et l'inscription échoue 
 3. Je reçois un mail de vérification 
 4. Le mail contient un lien pour confirmer mon inscription 
 5. En cliquant sur le lien, une page affiche qu'on est bien inscrit
