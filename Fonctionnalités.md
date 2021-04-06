@@ -3,7 +3,7 @@
 Pour la formation en ligne, il faut adjoindre à des outils de visioconférence (audio + partage d'écran) un ensemble de fonctionnalités pour faciliter l'apprentissage et donner du retour aux formateurs et étudiants.
 Développer une partie de ces fonctionnalités est le but de ce projet.
 
-
+Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou framateam. Un canal peut rassembler une ou plusieurs sessions de formation, ou des étudiants indépendamment de sessions définiées. Le travail se fait par _séance_.
 
 ## Rôles
 * Formateur : personne qui anime une formation à distance.
@@ -18,6 +18,7 @@ Développer une partie de ces fonctionnalités est le but de ce projet.
    1. Le _formateur_ crée un exercice à faire en groupe (EFG).
    1. Le participant crée un groupe et y ajoute des étudiants.
    1. Le participant liste les groupes de l'EFG.
+   1. Le participant liste les EFG de la 
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
    1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre)
    1. Le participant répond à une question
