@@ -8,8 +8,6 @@
 ||1.4 Le participant liste les EFG du canal. [1]|
 |Ayoub|1.1 Le formateur crée un exercice à faire en groupe (EFG)|
 ||1.2 Le participant crée un groupe et y ajoute des étudiants. |
-|Carole|5.4 L'étudiant liste ses questionnaires|
-||5.5 L'étudiant répond à un questionnaire.|
 |Benjamin|1.3 Le participant liste les groupes de l'EFG. [2, peut explorer JSON] |
 ||8.2 Le gestionnaire l'ajoute dans une session de formation (ou l'en retire, si erreur)|
 |Bienvenu|2.2 Le participant répond à une question|
