@@ -7,6 +7,7 @@
 |Ayoub|1.1 Le formateur crée un exercice à faire en groupe (EFG)|
 |Anouar|8.1 L'étudiant s'inscrit sur l'application (confirmation par email). [3]|
 ||1.4 Le participant liste les EFG du canal. [1]|
+|Ayoub|1.1 Le formateur crée un exercice à faire en groupe (EFG)|
 |Carole|5.4 L'étudiant liste ses questionnaires|
 ||5.5 L'étudiant répond à un questionnaire.|
 |Benjamin|1.3 Le participant liste les groupes de l'EFG. [2, peut explorer JSON] |
