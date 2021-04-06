@@ -5,8 +5,8 @@
 * Si bien que je peux m'inscrire sur un cours
 
 ## Test d'acceptation
-* On doit avoir un formulaire d'inscription
-* On doit avoir un bouton permettant de valider le formulaire
-* Les inputs doivent être sécurisé 
-* on doit recevoir un mail de confirmation dans le cas ou le formulaire est validé 
-* En cas d'erreur, on doit recevoir une alerte nous informant que les informations entrées ne correspondent pas aux info attendus
+1. Je dois saisir mon prénom et mon nom, mon email, un mot de passe, confirmation mot de passe
+2. Je dois valider mon inscription avec un bouton
+3. Je reçoit un mail de vérification 
+4. 
+
