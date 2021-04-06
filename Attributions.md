@@ -13,7 +13,10 @@
 ||9.1 L'administrateur gère les canaux (crud).|
 |Bienvenu|2.2 Le participant répond à une question|
 ||2.3 Le participant affiche les réponses à une question|
+|Sandra|5.1 Le formateur liste ses questionnaires (toutes sessions confondues).|
+||5.2 Le formateur crée, modifie, supprime un questionnaire.|
 |Shanna|9.3 Le membre liste les membres d'un canal|
 ||9.4 Le membre liste les canaux dont il est membre|
 |Amir|7.1 Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants)|
 ||7.2 Le membre peut afficher le trombinoscope d'une session|
+
