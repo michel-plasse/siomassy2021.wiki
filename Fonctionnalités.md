@@ -48,13 +48,13 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le _membre_ peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants). [1]
    1. Le _membre_ peut afficher le trombinoscope d'une session. [1]
 1. Inscription des étudiants, pour soulager l'administration :
-   1. L'_étudiant_ s'inscrit sur l'application (confirmation par email).
-   1. Le _gestionnaire_ ou le _formateur_ l'accepte dans une session de formation (ou l'en retire, si erreur).
+   1. L'_étudiant_ s'inscrit sur l'application (confirmation par email). [3]
+   1. Le _gestionnaire_ ou le _formateur_ l'accepte dans une session de formation (ou l'en retire, si erreur). [2]
 1. Gestion des canaux
-   1. L'administrateur crée ou supprime des canaux.
-   1. L'administrateur ajoute ou retire un membre au canal.
-   1. Le membre liste les membres d'un canal.
-   1. Le membre liste les canaux dont il est membre.
+   1. L'administrateur gère les canaux (crud). [2]
+   1. L'administrateur ajoute ou retire un membre au canal. [1 ou 2]
+   1. Le membre liste les membres d'un canal. [1]
+   1. Le membre liste les canaux dont il est membre. [1]
 1. _Distribution de tâches par consensus (votes, tirage au sort pour départager ?) : le kanban suffit ?_
 1. Kanban, pour suivre le travail
    1. Le participant peut lister les tâches
