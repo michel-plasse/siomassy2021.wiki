@@ -40,7 +40,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. L'_étudiant_ répond à un questionnaire. [1], à fusionner avec « liste ses »
 1. Evaluations
    1. Le _formateur_ liste les évaluations qu'il a données ou va donner. [1]
-   1. L'_étudiant_ liste celles qu'il a passées ou va passer. [1], à fusionner avec précédente
+   1. L'_étudiant_ liste les évaluations qu'il a passées ou va passer. [1]
    1. Le _formateur_ planifie une évaluation (et la modifier ou la supprimer). [1]
    1. Le formateur liste les notes pour une évaluation. [1]
    1. Le formateur saisit les notes d'une évaluation. [2]
