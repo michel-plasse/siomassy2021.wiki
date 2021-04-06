@@ -31,14 +31,14 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le _membre_ liste les présences à une séance. [1]
    1. Le _membre_ liste la présence d'un étudiant donné à toutes les séances. [1]
 1. Suivi de qui a participé et beaucoup durant la séance (ou l'ensemble), pour équilibrer les interventions de chacun
-   1. Le _formateur_ affiche les participations de chaque étudiant (à la séance et au total des séances).
-   1. Il les met à jour (pas/un peu/beaucoup).
+   1. Le _formateur_ affiche les participations de chaque étudiant (à la séance et au total des séances). [2]
+   1. Il les met à jour (pas/un peu/beaucoup). [1]
 1. Questionnaires, pour que les étudiants et le formateur mesurent les acquis de chacun :
-   1. Le _formateur_ liste ses questionnaires (toutes sessions confondues).
-   1. Le _formateur_ crée, modifie, supprime un questionnaire.
-   1. Le _formateur_ ajoute un questionnaire à une séance.
-   1. L'_étudiant_ liste ses questionnaires.
-   1. L'_étudiant_ répond à un questionnaire.
+   1. Le _formateur_ liste ses questionnaires (toutes sessions confondues). [1]
+   1. Le _formateur_ affiche, crée, modifie, supprime un questionnaire. [2]
+   1. Le _formateur_ ajoute un questionnaire à une séance. [1]
+   1. L'_étudiant_ liste ses questionnaires. [1]
+   1. L'_étudiant_ répond à un questionnaire. [1], à fusionner avec « liste ses »
 1. Evaluations
    1. Le _formateur_ liste les évaluations qu'il a données ou va donner.
    1. L'_étudiant_ liste celles qu'il a passées ou va passer.
