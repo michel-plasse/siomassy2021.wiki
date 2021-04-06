@@ -7,6 +7,6 @@
 ## Test d'acceptation
 1. Je dois saisir mon prénom et mon nom, mon email, un mot de passe, confirmation mot de passe
 2. Je dois valider mon inscription avec un bouton
-3. Je reçoit un mail de vérification 
+3. Je reçois un mail de vérification 
 4. 
 
