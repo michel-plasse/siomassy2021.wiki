@@ -13,3 +13,5 @@
 ||9.1 L'administrateur gère les canaux (crud).|
 |Bienvenu|2.2 Le participant répond à une question|
 ||2.3 Le participant affiche les réponses à une question|
+|Shanna|9.3 Le membre liste les membres d'un canal|
+||9.4 Le membre liste les canaux dont il est membre|
