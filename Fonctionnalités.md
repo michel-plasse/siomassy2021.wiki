@@ -22,14 +22,14 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le participant liste les groupes de l'EFG. [2, peut explorer JSON]
    1. Le participant liste les EFG du canal. [1]
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
-   1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre)
-   1. Le participant répond à une question
-   1. Le participant affiche les réponses à une question
-   1. Le participant liste les questions (de quoi : classe, promotion, session ?)
+   1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2]
+   1. Le participant répond à une question [1]
+   1. Le participant affiche les réponses à une question [1]
+   1. Le participant liste les questions (de quoi : classe, promotion, session ?) [1]
 1. Feuille de présence, pour faciliter au maximum cette tâche administrative :
-   1. L'_étudiant_ signale sa présence à la séance courante.
-   1. Le _membre_ liste les présences à une séance.
-   1. Le _membre_ liste la présence d'un étudiant donné à toutes les séances.
+   1. L'_étudiant_ signale sa présence à la séance courante. [1]
+   1. Le _membre_ liste les présences à une séance. [1]
+   1. Le _membre_ liste la présence d'un étudiant donné à toutes les séances. [1]
 1. Suivi de qui a participé et beaucoup durant la séance (ou l'ensemble), pour équilibrer les interventions de chacun
    1. Le _formateur_ affiche les participations de chaque étudiant (à la séance et au total des séances).
    1. Il les met à jour (pas/un peu/beaucoup).
