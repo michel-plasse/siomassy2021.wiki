@@ -1,6 +1,6 @@
 # Inscription des étudiants
 ## Histoire utilisateur
-* En tant que utilisateur (étudiant)
+* En tant qu'utilisateur (étudiant)
 * Je peux m'inscrire 
 * Si bien que je peux m'identifier dans l'application web
 
