@@ -5,7 +5,7 @@
 |Amir|7.1 Le membre peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants)|
 ||7.2 Le membre peut afficher le trombinoscope d'une session|
 |Anouar|8.1 L'étudiant s'inscrit sur l'application (confirmation par email). [3]|
-||Le participant liste les EFG du canal. [1]|
+||1.4 Le participant liste les EFG du canal. [1]|
 |Ayoub|1.1 Le formateur crée un exercice à faire en groupe (EFG)|
 ||1.2 Le participant crée un groupe et y ajoute des étudiants. |
 |Carole|5.4 L'étudiant liste ses questionnaires|
