@@ -27,4 +27,5 @@
 ||7.2 Le membre peut afficher le trombinoscope d'une session|
 ||Sana|3.1 L'étudiant signale sa présence à la séance courante|
 ||3.2 Le membre liste les présences à une séance|
-
+|Hanane|4.1 Le formateur affiche les participations de chaque étudiant (à la séance et au total des séances). 
+|Hanane|4.2  Il les met à jour (pas/un peu/beaucoup). 
