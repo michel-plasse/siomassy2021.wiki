@@ -56,7 +56,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le _gestionnaire_ ou le _formateur_ l'accepte dans une session de formation (ou l'en retire, si erreur). [2]
 1. Gestion des canaux, pour organiser les « classes » et les matières
    1. L'administrateur gère les canaux (crud). [2]
-   1. L'administrateur ajoute ou retire un membre au canal. [1 ou 2]
+   1. L'administrateur gère les membres d'un canal. [2]
    1. Le membre liste les membres d'un canal. [1]
    1. Le membre liste les canaux dont il est membre. [1]
 1. Kanban, pour suivre le travail
