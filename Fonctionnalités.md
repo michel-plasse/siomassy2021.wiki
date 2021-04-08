@@ -39,6 +39,9 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le _formateur_ ajoute un questionnaire à une séance. [1]
    1. L'_étudiant_ liste ses questionnaires. [1]
    1. L'_étudiant_ répond à un questionnaire. [1], à fusionner avec « liste ses »
+   1. Le _formateur_ lance un questionnaire dans une séance. [1]
+   1. Le _formateur_ liste les passages de questionnaire. [2]
+   1. Le _formateur_ affiche les résultats d'un passage de questionnaire. [1]
 1. Evaluations
    1. Le _formateur_ liste les évaluations qu'il a données ou va donner. [1]
    1. L'_étudiant_ liste les évaluations qu'il a passées ou va passer. [1]
