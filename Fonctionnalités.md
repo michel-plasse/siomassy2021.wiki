@@ -43,7 +43,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le _formateur_ liste les passages de questionnaire. [2]
    1. Le _formateur_ affiche les résultats d'un passage de questionnaire. [1]
 1. Evaluations
-   1. Le _formateur_ liste les évaluations qu'il a données ou va donner. [1]
+   1. Le _formateur_ liste les évaluations qu'il a données ou va donner. [2]
    1. L'_étudiant_ liste les évaluations qu'il a passées ou va passer. [1]
    1. Le _formateur_ planifie une évaluation (et la modifier ou la supprimer). [1]
    1. Le formateur liste les notes pour une évaluation. [1]
