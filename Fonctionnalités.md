@@ -30,6 +30,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. L'_étudiant_ signale sa présence à la séance courante. [1]
    1. Le _membre_ liste les présences à une séance. [1]
    1. Le _membre_ liste la présence d'un étudiant donné à toutes les séances. [1]
+   1. Le _formateur_ démarre une séance. [1]
 1. Suivi de qui a participé et beaucoup durant la séance (ou l'ensemble), pour équilibrer les interventions de chacun
    1. Le _formateur_ affiche les participations de chaque étudiant à la séance (et au total des séances), et met à jour celle courante (absent/aucune/un peu/beaucoup). [2]
 1. Questionnaires, pour que les étudiants et le formateur mesurent les acquis de chacun :
