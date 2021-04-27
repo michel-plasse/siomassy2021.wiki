@@ -1,5 +1,11 @@
 # Les données qui doivent être présentes pour pouvoir tester les fonctionnalités
 
+## Fcts 1.1 [Ayoub] (EFG)
+
+1.Il faut deux canaux minimums
+1.Il nous deux exercices
+
+
 ## Fcts 4.1 & 4.2 [ Hanane] (Les participations)
 1. il faut pour le jour courant une séance courante
 2. il faut au moins deux canaux pour pouvoir distinguer
