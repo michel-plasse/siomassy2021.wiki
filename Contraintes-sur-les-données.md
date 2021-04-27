@@ -5,6 +5,13 @@
 1. Il nous faut au minimum 2 canaux
 2. Il faut au minimum 2 formateurs
 3. Il faut 2 EGF au minimum 
+4. Il  faut au minimum 2 étudiants par groupe
+5. Il faut au minimum 5 étudiants dans un canal 
+6. Il faut une question de chaque type (choix multiple, saisie libre, ...)
+7. Il nous faut des réponses à toutes nos questions (15 réponses)
+8. Et des non réponses (des étudiants qui ont pas répondu)
+9. 
+
 
 ## Fcts 1.1 [Ayoub] (EFG)
 
