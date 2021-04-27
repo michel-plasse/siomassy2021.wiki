@@ -4,7 +4,7 @@
 
 1. Il nous faut au minimum 2 canaux
 2. Il faut au minimum 2 formateurs
-3. Il faut 2 EGF au minimum 
+3. Il faut 2 EFG au minimum 
 4. Il  faut au minimum 2 étudiants par groupe
 5. Il faut au minimum 5 étudiants dans un canal 
 6. Il faut une question de chaque type (choix multiple, saisie libre, ...)
