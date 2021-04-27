@@ -18,7 +18,7 @@
 1. 3 options dans chaque question
 1. 2 entrainements, dont 1 sur le même questionnaire
 1. Pour chaque entrainement, le passage par chaque étudiant
-1. + les réponses de chaque étudiant
+1. Et les réponses de chaque étudiant
 1. 2 évaluations passées + 1 à passer pour un formateur dans un canal
 1. Notes de chaque étudiant à ces évaluations passées
 
@@ -44,8 +44,7 @@
 5. il faut une participation à chacun à chaque séance.
 
 ## Fcts  6.1 [ Hanane] (les évaluations)
-1. il faut 2 évaluations passées + 1 à passer pour un formateur dans un canal
-1. il faut les Notes de chaque étudiant à ces évaluations passées
+1.Les évaluations ont au moins deux évaluations.
 
 
 ## Fcts 1.2 [ Amir] (groupe)
