@@ -35,7 +35,10 @@ Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 1. Il faut un profil formateur
 1. Il faut qu’un questionnaire ait au moins 4 questions
 
-
+## Fcts 5.3 [Christelle] le formateur ajoute un questionnaire à la séance.
+1. Il faut au moins 2 étudiants dans la séance.
+1.le questionnaire  avec au moins deux questions.
+1. Le questionnaire doit convenir à la séance.
 
 ## Fcts 5.4 [Carole] (Étudiant liste ses questionnaires)
 1. Il faut un profil étudiant  
@@ -49,10 +52,7 @@ Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 1. Le questionnaire doit comporter au moins 4 questions pour les différencier    
 
 
-## Fcts 5.3 [Christelle] le formateur ajoute un questionnaire à la séance.
-1. Il faut au moins 2 étudiants dans la séance.
-1.le questionnaire  avec au moins deux questions.
-1. Le questionnaire doit convenir à la séance.
+
 
 ## Fcts 9.1 [Christelle] En tant qu’administrateur je gère les canaux.
 1. Un canal doit avoir aux moins deux participants
