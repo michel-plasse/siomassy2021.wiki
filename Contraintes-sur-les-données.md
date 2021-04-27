@@ -10,6 +10,6 @@
 *  il faut au moins 2 canaux
 
 ## Fcts 8.1 & 1.4 [ Anouar] (inscription et liste)
-1. Il faut au moins 1 inscrits
+1. Il faut au moins 1 inscrit
 2. Il faut un canal de crée 
 3. Il faut au moins 2 EFG dans un canal 
