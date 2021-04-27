@@ -11,8 +11,12 @@
 
 
 ## Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
+Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 * Il faut au moins un participant
-*  il faut au moins 2 canaux
+* il faut 2 exercices à faire en groupe
+* il faut au moins 2 canaux et 
+* il faut 5 participants dans un canal 
+
 
 ## Fcts 8.1 [ Anouar] (inscription)
 1. Il faut au moins 1 inscrit
