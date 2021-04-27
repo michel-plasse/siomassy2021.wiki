@@ -64,7 +64,7 @@
 
 ## Fcts 5.2 [Sandra] (Le formateur crée, modifie, supprime des questionnaires)
 1. Il faut un profil formateur
-1. Il faut qu’un questionnaire ait au moins 4 questions
+1. Il faut qu’un questionnaire ait au moins 2 questions
 
 ## Fcts 5.3 [Christelle] le formateur ajoute un questionnaire à la séance.
 1. Il faut au moins 2 étudiants dans la séance.
