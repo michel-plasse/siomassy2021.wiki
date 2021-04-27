@@ -80,11 +80,14 @@
 1. Un canal doit avoir aux moins deux participants
 2. Lister les canaux par types .
 
-## Fcts 2.2 [Bienvenu]  Le participant répond à une question
-• Il faut  au moins un canal
-• Il faut au moins une question 
-• Il faut au moins un participant pour répondre à la question
 
-##Fcts 2.3 [Bienvenu] le participant affiche les réponses à une question
-• Il faut au moins un canal
-• Il faut au moins une réponse à la question posée
+
+## Fcts 2.2 [Bienvenu]  Le participant répond à une question.
+• Il faut  au moins un canal.
+• Il faut au moins une question. 
+• Il faut au moins un participant pour répondre à la question.
+
+
+##Fcts 2.3 [Bienvenu] le participant affiche les réponses à une question.
+• Il faut au moins un canal.
+• Il faut au moins une réponse à la question posée.
