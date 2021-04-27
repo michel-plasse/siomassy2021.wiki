@@ -8,3 +8,7 @@
 ## Fcts 1.2 & 7.1 [ Amir] 
 * Il faut au moins un participant
 *  il faut au moins 2 canaux
+
+## Fcts 8.1 & 1.4 [ Anouar] (inscription et liste)
+1. Il faut au moins 1 inscrits
+2. Il faut au moins 2 EFG dans un canal 
