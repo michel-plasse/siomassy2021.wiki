@@ -22,12 +22,12 @@
 2. Il faut au moins 2 EFG dans un canal
 
 
-##Fcts 5.4 [Carole] (Étudiant liste ses questionnaires)
+## Fcts 5.4 [Carole] (Étudiant liste ses questionnaires)
 1. Il faut un profil étudiant  
 1. Il faut au moins 2 questionnaires répondus par étudiant pour pouvoir les lister
 
 
-##Fcts 5.5 [Carole] (Étudiant répond à un questionnaire)
+## Fcts 5.5 [Carole] (Étudiant répond à un questionnaire)
 1. Il faut au moins deux canaux pour pouvoir différencier les questionnaires     
 1. Il faut au moins deux étudiants, avec leurs profils créés   
 1. Il faut au moins un questionnaire à remplir, créé par le formateur     
