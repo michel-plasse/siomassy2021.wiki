@@ -19,8 +19,8 @@
 1. 2 entrainements, dont 1 sur le même questionnaire
 1. Pour chaque entrainement, le passage par chaque étudiant
 1. + les réponses de chaque étudiant
-1. 2 évaluations pour un formateur dans un canal
-1. Notes de chaque étudiant à ces évaluations
+1. 2 évaluations passées + 1 à passer pour un formateur dans un canal
+1. Notes de chaque étudiant à ces évaluations passées
 
 
 ## 2e configuration (pour les paginations)
