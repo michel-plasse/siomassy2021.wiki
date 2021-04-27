@@ -10,7 +10,8 @@
 6. Il faut une question de chaque type (choix multiple, saisie libre, ...)
 7. Il nous faut des réponses à toutes nos questions (15 réponses)
 8. Et des non réponses (des étudiants qui ont pas répondu)
-9. 
+9. Il faut au moins 2 séances historiques avec les présences des étudiants
+
 
 
 ## Fcts 1.1 [Ayoub] (EFG)
