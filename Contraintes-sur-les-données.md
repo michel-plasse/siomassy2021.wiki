@@ -1,6 +1,6 @@
 # Les données qui doivent être présentes pour pouvoir tester les fonctionnalités
 
-## Fcts 4.1 & 4.2 [ Hanane] (participations)
+## Fcts 4.1 & 4.2 [ Hanane] (Les participations)
 1. il faut pour le jour courant une séance courante
 2. il faut au moins deux canaux pour pouvoir distinguer
 3. il faut au moins 3 séances dans un canal
