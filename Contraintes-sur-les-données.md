@@ -41,7 +41,7 @@ Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 
 ## Fcts 5.3 [Christelle] le formateur ajoute un questionnaire à la séance.
 1. Il faut au moins 2 étudiants dans la séance.
-1.le questionnaire  avec au moins deux questions.
+1. le questionnaire  avec au moins deux questions.
 1. Le questionnaire doit convenir à la séance.
 
 ## Fcts 9.1 [Christelle] En tant qu’administrateur je gère les canaux.
