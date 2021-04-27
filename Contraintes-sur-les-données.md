@@ -1,5 +1,11 @@
 # Les données qui doivent être présentes pour pouvoir tester les fonctionnalités
 
+#SYNTHESE 
+
+1. Il nous faut au minimum 2 canaux
+2. Il faut au minimum 2 formateurs
+3. Il faut 2 EGF au minimum 
+
 ## Fcts 1.1 [Ayoub] (EFG)
 
 1. Il faut deux canaux minimums
