@@ -14,12 +14,13 @@
 * Il faut au moins un participant
 *  il faut au moins 2 canaux
 
-## Fcts 8.1 & 1.4 [ Anouar] (inscription)
+## Fcts 8.1 [ Anouar] (inscription)
 1. Il faut au moins 1 inscrit
 
 ## Fcts 1.4 [ Anouar] (liste EFG)
 1. Il faut un canal de créer
 2. Il faut au moins 2 EFG dans un canal
+3. Il faut au moins 2 canaux
 
 
 ## Fcts 5.4 [Carole] (Étudiant liste ses questionnaires)
