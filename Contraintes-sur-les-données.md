@@ -2,15 +2,22 @@
 
 # SYNTHESE 
 
-1. Il nous faut au minimum 2 canaux
-2. Il faut au minimum 2 formateurs
-3. Il faut 2 EFG au minimum 
-4. Il  faut au minimum 2 étudiants par groupe
-5. Il faut au minimum 5 étudiants dans un canal 
-6. Il faut une question de chaque type (choix multiple, saisie libre, ...)
-7. Il nous faut des réponses à toutes nos questions (15 réponses)
-8. Et des non réponses (des étudiants qui ont pas répondu)
-9. Il faut au moins 2 séances historiques avec les présences des étudiants
+1. Au minimum 2 canaux
+1. Au minimum 2 formateurs
+1. 2 EFG au minimum sur un canal
+1. 2 groupes sur chaque EFG (si possible différents)
+1. Au minimum 2 étudiants par groupe
+1. => 5 étudiants dans un canal 
+1. Une question de chaque type (choix multiple, saisie libre, oui/non)
+1. Des réponses à toutes nos questions (15 réponses), avec des non réponses (des étudiants qui ont pas répondu)
+1. 2 séances sur 1 canal historiques
+1. Présences des étudiants à ces séances
+1. Participations à ces séances
+1. 2 questionnaires sur 1 canal
+1. 2 questions dans chacun
+1. 3 options dans chaque question
+1. 
+
 
 
 
