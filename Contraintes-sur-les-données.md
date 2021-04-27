@@ -92,3 +92,6 @@
 ## Fcts 3.1&3.2 [Sana] L'étudiant signale sa présence à la séance courante & Le membre liste les présences à une séance 
 1. Il faut au moins 2 séances 
 2. Il faut au moins 2 présences
+## Fcts 6.2 [Sana]L'étudiant liste les évaluations qu'il a passées ou va passer
+1. Il faut au moins une évaluation à passer 
+2. Il faut au moins une évaluations déjà passée. 
