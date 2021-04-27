@@ -30,10 +30,14 @@
 1.Les évaluations ont au moins deux évaluations.
 
 
-## Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
-Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
+## Fcts 1.2[ Amir] (groupe)
+Fcts 1.2 & 7.1 [ Amir] (groupe)
 * Il faut au moins un participant
 * il faut 2 exercices à faire en groupe
+
+
+## Fcts 7.1 [ Amir] (canal)
+Fcts 1.2 & 7.1 [ Amir] (canal)
 * il faut au moins 2 canaux et 
 * il faut 5 participants dans un canal 
 
