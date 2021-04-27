@@ -85,10 +85,10 @@
 • Il faut au moins une question 
 • Il faut au moins un participant pour répondre à la question
 
-##Fcts 2.3 [Bienvenu] le participant affiche les réponses à une question
+## Fcts 2.3 [Bienvenu] le participant affiche les réponses à une question
 • Il faut au moins un canal
 • Il faut au moins une réponse à la question posée
 
-##Fcts 3.1&3.2 [Sana] L'étudiant signale sa présence à la séance courante & Le membre liste les présences à une séance 
+## Fcts 3.1&3.2 [Sana] L'étudiant signale sa présence à la séance courante & Le membre liste les présences à une séance 
 •Il faut au moins 2 séances 
 •Il faut au moins 2 présences
