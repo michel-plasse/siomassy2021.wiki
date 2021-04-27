@@ -36,4 +36,15 @@ Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 1. Il faut au moins deux canaux pour pouvoir différencier les questionnaires     
 1. Il faut au moins deux étudiants, avec leurs profils créés   
 1. Il faut au moins un questionnaire à remplir, créé par le formateur     
-1. Le questionnaire doit comporter au moins 4 questions pour les différencier     
+1. Le questionnaire doit comporter au moins 4 questions pour les différencier    
+
+
+## Fcts 5.3 [Christelle] le formateur ajoute un questionnaire à la séance.
+Il faut au moins 2 étudiants dans la séance.
+le questionnaire  avec au moins deux questions.
+Le questionnaire doit convenir à la séance.
+
+## Fcts 9.1 [Christelle] En tant qu’administrateur je gère les canaux.
+1. Un canal doit avoir aux moins deux participants
+2. Lister les canaux par types .
+
