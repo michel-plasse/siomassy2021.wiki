@@ -3,7 +3,7 @@
 ## Fcts 1.1 [Ayoub] (EFG)
 
 1. Il faut deux canaux minimums
-1. Il nous deux exercices
+1. Il nous faut deux exercices
 
 
 ## Fcts 4.1 & 4.2 [ Hanane] (Les participations)
