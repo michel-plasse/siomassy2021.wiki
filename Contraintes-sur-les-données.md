@@ -94,13 +94,13 @@
 2. Lister les canaux par types .
 
 ## Fcts 2.2 [Bienvenu]  Le participant répond à une question
-• Il faut  au moins un canal
-• Il faut au moins une question 
-• Il faut au moins un participant pour répondre à la question
+1 Il faut  au moins un canal
+2 Il faut au moins une question 
+3 Il faut au moins un participant pour répondre à la question.
 
 ## Fcts 2.3 [Bienvenu] le participant affiche les réponses à une question
-• Il faut au moins un canal
-• Il faut au moins une réponse à la question posée
+1 Il faut au moins un canal
+2 Il faut au moins une réponse à la question posée.
 
 ## Fcts 3.1&3.2 [Sana] L'étudiant signale sa présence à la séance courante & Le membre liste les présences à une séance 
 1. Il faut au moins 2 séances 
