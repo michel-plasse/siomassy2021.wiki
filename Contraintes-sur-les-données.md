@@ -90,5 +90,5 @@
 • Il faut au moins une réponse à la question posée
 
 ## Fcts 3.1&3.2 [Sana] L'étudiant signale sa présence à la séance courante & Le membre liste les présences à une séance 
-•Il faut au moins 2 séances 
-•Il faut au moins 2 présences
+1. Il faut au moins 2 séances 
+2. Il faut au moins 2 présences
