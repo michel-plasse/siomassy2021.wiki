@@ -44,7 +44,8 @@
 5. il faut une participation à chacun à chaque séance.
 
 ## Fcts  6.1 [ Hanane] (les évaluations)
-1.Les évaluations ont au moins deux évaluations.
+1. il faut 2 évaluations passées + 1 à passer pour un formateur dans un canal
+1. il faut les Notes de chaque étudiant à ces évaluations passées
 
 
 ## Fcts 1.2 [ Amir] (groupe)
