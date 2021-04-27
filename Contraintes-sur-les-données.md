@@ -13,10 +13,18 @@
 1. 2 séances sur 1 canal historiques
 1. Présences des étudiants à ces séances
 1. Participations à ces séances
-1. 2 questionnaires sur 1 canal
+1. 3 questionnaires sur 1 canal
 1. 2 questions dans chacun
 1. 3 options dans chaque question
-1. 
+1. 2 entrainements, dont 1 sur le même questionnaire
+1. Pour chaque entrainement, le passage par chaque étudiant
+1. + les réponses de chaque étudiant
+1. 2 évaluations pour un formateur dans un canal
+1. Notes de chaque étudiant à ces évaluations
+
+
+## 2e configuration (pour les paginations)
+1. Plus de 15 entrainements dans un canal
 
 
 
@@ -64,7 +72,7 @@
 
 ## Fcts 5.2 [Sandra] (Le formateur crée, modifie, supprime des questionnaires)
 1. Il faut un profil formateur
-1. Il faut qu’un questionnaire ait au moins 2 questions
+1. Il faut qu’un questionnaire ait au moins 4 questions
 
 ## Fcts 5.3 [Christelle] le formateur ajoute un questionnaire à la séance.
 1. Il faut au moins 2 étudiants dans la séance.
