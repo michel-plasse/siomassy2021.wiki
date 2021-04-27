@@ -5,7 +5,7 @@
 2. le pourcentage a au moins 2 participations.
 3. Les évaluations ont au moins deux évaluations.
 
-## Fcts 1.2 & 7.1 [ Amir] 
+## Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 * Il faut au moins un participant
 *  il faut au moins 2 canaux
 
