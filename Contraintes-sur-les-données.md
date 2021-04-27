@@ -67,15 +67,11 @@
 1. Il faut un profil étudiant  
 1. Il faut au moins 2 questionnaires répondus par étudiant pour pouvoir les lister
 
-
 ## Fcts 5.5 [Carole] (Étudiant répond à un questionnaire)
 1. Il faut au moins deux canaux pour pouvoir différencier les questionnaires     
 1. Il faut au moins deux étudiants, avec leurs profils créés   
-1. Il faut au moins un questionnaire à remplir, créé par le formateur     
-1. Le questionnaire doit comporter au moins 4 questions pour les différencier    
-
-
-
+1. Il faut au moins deux questionnaires à remplir, créé par le formateur par canal   
+1. Le questionnaire doit comporter au moins 2 questions    
 
 ## Fcts 9.1 [Christelle] En tant qu’administrateur je gère les canaux.
 1. Un canal doit avoir aux moins deux participants
