@@ -26,6 +26,16 @@ Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 2. Il faut au moins 2 EFG dans un canal
 3. Il faut au moins 2 canaux
 
+## Fcts 5.1 [Sandra] (Le formateur liste des questionnaires)
+
+1. Il faut un profil formateur
+1. Il faut que des questionnaires soient accessibles
+
+## Fcts 5.2 [Sandra] (Le formateur crée, modifie, supprime des questionnaires)
+1. Il faut un profil formateur
+1. Il faut qu’un questionnaire ait au moins 4 questions
+
+
 
 ## Fcts 5.4 [Carole] (Étudiant liste ses questionnaires)
 1. Il faut un profil étudiant  
@@ -41,7 +51,7 @@ Fcts 1.2 & 7.1 [ Amir] (groupe et canal)
 
 ## Fcts 5.3 [Christelle] le formateur ajoute un questionnaire à la séance.
 1. Il faut au moins 2 étudiants dans la séance.
-1. le questionnaire  avec au moins deux questions.
+1.le questionnaire  avec au moins deux questions.
 1. Le questionnaire doit convenir à la séance.
 
 ## Fcts 9.1 [Christelle] En tant qu’administrateur je gère les canaux.
