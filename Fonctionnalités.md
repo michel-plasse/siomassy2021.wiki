@@ -23,9 +23,9 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. Le participant liste les EFG du canal. [1] *Anouar*
 1. Poser une question, pour avoir un retour rapide (y compris les pouces) :
    1. Le formateur pose une question (oui/non, à choix multiples, à saisie libre) [2] 
-   1. Le participant répond à une question [1] **
+   1. Le participant répond à une question [1] 
    1. Le participant affiche les réponses à une question [1]
-   1. Le participant liste les questions du canal [1]*Borel*
+   1. Le participant liste les questions du canal [1]
 1. Feuille de présence, pour faciliter au maximum cette tâche administrative :
    1. L'_étudiant_ signale sa présence à la séance courante. [1]
    1. Le _membre_ liste les présences à une séance. [1]
@@ -47,7 +47,7 @@ Les étudiants s'abonnent à des _canaux_ de communication, comme sur discord ou
    1. L'_étudiant_ liste les évaluations qu'il a passées ou va passer. [1]
    1. Le _formateur_ planifie une évaluation (et la modifier ou la supprimer). [1]
    1. Le formateur liste les notes pour une évaluation. [1]
-   1. Le formateur saisit les notes d'une évaluation. [2] *Borel*
+   1. Le formateur saisit les notes d'une évaluation. [2]
 1. Trombinoscope par session, pour mieux se connaître :
    1. Le _membre_ peut lister les sessions en cours (et en option les anciennes, pour se rappeler d'anciens étudiants). [1]
    1. Le _membre_ peut afficher le trombinoscope d'une session. [1]
