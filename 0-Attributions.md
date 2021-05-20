@@ -31,4 +31,4 @@
 |Sandra|5.1 Le formateur liste ses questionnaires (toutes sessions confondues). [1]|
 ||5.2 Le formateur affiche, crée, modifie, supprime un questionnaire. [2]|
 |Shanna|9.3 Le membre liste les membres d'un canal|
-||2.4 Le formateur pose une question (oui/non, à choix multiples, à saisie libre)|
+||9.4 Le formateur pose une question (oui/non, à choix multiples, à saisie libre)|
